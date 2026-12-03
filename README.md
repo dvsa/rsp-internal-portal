@@ -86,6 +86,12 @@ Run the following command to build, bundle and package the required artifacts.
 
 The resulting archive (package.zip) will be available on the `dist/` directory and ready for deployment.
 
+### Deployment
+
+- `ci.yaml`: Runs lint, tests, security checks and builds on pushes. Uploads branch ZIPs and matching versioned assets to S3 for `feat/`, `feature/`, `fix/` and `master` branches. Does not deploy.
+- `release.yaml`: Runs Release Please on `master`. When a release is created, rebuilds and stores its ZIP and matching assets in S3 with the object tag `promote=YES` for cross-bucket replication. Does not deploy.
+- `update-code.yaml`: Manually deploys a selected S3 ZIP's assets, Lambda code, or both to nonprod. Uses the `ASSETS_BUCKET_NAME` secret for the destination assets bucket. Checks matching assets and removes stale files; when both are selected, assets deploy before Lambda.
+
 ### Git Hooks
 
 Please set up the following prepush git hook in .git/hooks/pre-push
