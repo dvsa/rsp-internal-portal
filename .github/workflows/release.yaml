@@ -57,7 +57,7 @@ jobs:
           aws-region: ${{ secrets.RSP_AWS_REGION }}
       - name: Upload matching release assets and Lambda archive
         env:
-          RELEASE_BUCKET: ${{ secrets.BUCKET_NAME }}
+          RELEASE_BUCKET: ${{ secrets.RSP_NONPROD_S3_BUCKET_NAME }}
           RELEASE_TAG: ${{ needs.release-please.outputs.tag_name }}
         run: |
           node scripts/upload-assets.ts release-build/package.zip "$RELEASE_BUCKET" "$RELEASE_TAG" --release
