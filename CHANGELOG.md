@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.1.0](https://github.com/dvsa/rsp-internal-portal/compare/v4.0.1...v4.1.0) (2026-12-07)
+
+
+### Features
+
+* Node 24 upgrade ([#208](https://github.com/dvsa/rsp-internal-portal/issues/208)) ([da61e1f](https://github.com/dvsa/rsp-internal-portal/commit/da61e1f03f99ab18619a06c53aee4ebad6f78fab))
+
 ## [4.0.1](https://github.com/dvsa/rsp-internal-portal/compare/v4.0.0...v4.0.1) (2024-08-30)
 
 
