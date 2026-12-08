@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.1.1](https://github.com/dvsa/rsp-internal-portal/compare/v4.1.0...v4.1.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* validate pull request titles ([#210](https://github.com/dvsa/rsp-internal-portal/issues/210)) ([86f98cb](https://github.com/dvsa/rsp-internal-portal/commit/86f98cbee20fac6847e44c93e42d3b9f55a04ad9))
+
 ## [4.1.0](https://github.com/dvsa/rsp-internal-portal/compare/v4.0.1...v4.1.0) (2026-12-07)
 
 
